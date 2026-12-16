@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    
+    {% include google-analytics.html %}
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    {% seo %}
+
+    <title>
+        {{ page.title }}
+    </title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/reset.css" />
+    <link rel="stylesheet" href="../assets/css/site-sections/blog/base.css" />
+    <link rel="stylesheet" href="../assets/css/components/header.css" />
+    <link rel="stylesheet" href="../assets/css/components/footer.css" />
+    <link rel="stylesheet" href="../assets/css/components/banner.css" />
+    <link rel="stylesheet" href="../assets/css/components/card-grid.css" />
+    <link rel="stylesheet" href="../assets/css/pages/index.css"
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    
+  </head>
+
+  <body>
+    <header class="header centering-container">
+      <div class="max-width-constraint">
+        <div class="header__inner">
+          <div class="header__left">
+            <h1 class="header__logo">Simon's Blog</h1>
+          </div>
+          <div class="header__right"></div>
+        </div>
+      </div>
+    </header>
+    
+    <img class="banner" src="{{ page.bannerImage }}" alt="" border="0" />    
+
+    {{ content }}
+
+    <footer class="footer centering-container">
+      <div class="max-width-constraint">
+        <div class="footer__inner">
+            <p class="text-align-center">&copy; Simon Sexton 2021</p>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/ae67d7c6f3.js"
+      crossorigin="anonymous"
+    ></script>
+    
+  </body>
+</html>

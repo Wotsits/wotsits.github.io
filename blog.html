@@ -1,0 +1,39 @@
+---
+layout: blog
+title: Simon's Blog
+bannerImage: assets/images/blog/landing-page/main-banner.jpeg
+---
+
+<main class="content">
+  <section class="welcome-section centering-container">
+    <div class="padding-horizontal-1 max-width-constraint">
+      <p class="welcome-section__paragraph">
+        Welcome to my little corner of the interweb. I use this space to
+        document my thoughts, rants, raves and travels. It is currently hidden
+        from search engines so, if you've got here, I've probably invited you
+        along you lucky, lucky thing you! In reality, you're probably my mum.
+      </p>
+    </div>
+  </section>
+
+  <section class="centering-container">
+    <div class="max-width-constraint">
+      <h2 class="section-heading">Latest Posts</h2>
+      <div id="blog-post-grid" class="card-grid">
+        {% for post in site.posts %}
+        <div class="card">
+          <div class="card__image-container">
+            <img src="{{ post.cardImage }}" alt="" lazy />
+          </div>
+          <div class="card__text-container">
+            <p class="card__title">{{ post.title }}</p>
+            <p class="card__date">{{ post.date }}</p>
+            <p class="card__exert">{{ post.excerpt }}</p>
+          </div>
+          <a class="card__link" href="{{post.url}}">{{ post.title }}</a>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+</main>
