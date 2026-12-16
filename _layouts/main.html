@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    {% include google-analytics.html %}
+
+    <meta charset="UTF-8" />
+    
+    {% seo %}
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      {{ page.title }}
+    </title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    {% include header.html %}
+
+    {{ content }}
+
+    {% include footer.html %}
+
+    {% include mobile-menu.html %}
+
+    <script
+      src="https://kit.fontawesome.com/ae67d7c6f3.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
