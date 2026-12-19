@@ -1,5 +1,5 @@
 ---
-layout: blog
+layout: post
 title: A Day in Guangzhou, China
 date: 2nd November 2026
 bannerImage: /assets/images/blog/landing-page/main-banner.jpeg

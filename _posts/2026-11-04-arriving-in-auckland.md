@@ -1,5 +1,5 @@
 ---
-layout: blog
+layout: post
 title: Arriving in Auckland
 date: 4th December 2026
 bannerImage: /assets/images/blog/landing-page/main-banner.jpeg

@@ -1,5 +1,5 @@
 ---
-layout: blog
+layout: post
 title: Walking the Queen Charlotte Track
 date: 1st December 2026
 bannerImage: /assets/images/blog/landing-page/main-banner.jpeg

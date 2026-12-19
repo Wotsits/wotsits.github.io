@@ -2,26 +2,24 @@
 <html lang="en">
   <head>
     <!-- Google tag (gtag.js) -->
-    
+
     {% include google-analytics.html %}
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
+
     {% seo %}
 
-    <title>
-        {{ page.title }}
-    </title>
+    <title>{{ page.title }}</title>
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="/assets/css/reset.css" />
     <link rel="stylesheet" href="/assets/css/site-sections/blog/base.css" />
+    <link rel="stylesheet" href="/assets/css/site-sections/blog/post.css" />
     <link rel="stylesheet" href="/assets/css/components/header.css" />
     <link rel="stylesheet" href="/assets/css/components/footer.css" />
     <link rel="stylesheet" href="/assets/css/components/banner.css" />
     <link rel="stylesheet" href="/assets/css/components/card-grid.css" />
-    <link rel="stylesheet" href="/assets/css/pages/index.css"
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -33,29 +31,25 @@
       href="https://fonts.googleapis.com/css2?family=Roboto:wght@500&display=swap"
       rel="stylesheet"
     />
-    
   </head>
 
   <body>
-    {% include blog-header.html %}
-    
-    {% include blog-banner.html %}
+    {% include blog-header.html %} {% include blog-banner.html %}
 
     <main class="content">
       <section class="centering-container">
         <div class="post max-width-constraint">
-          <h1 class="post__heading">{{ post.title }}</h1>
+          <h1 class="post__heading">{{ page.title }}</h1>
           {{ content }}
         </div>
       </section>
     </main>
 
-    {% include blog-footer.html %} 
+    {% include blog-footer.html %}
 
     <script
       src="https://kit.fontawesome.com/ae67d7c6f3.js"
       crossorigin="anonymous"
     ></script>
-    
   </body>
 </html>
