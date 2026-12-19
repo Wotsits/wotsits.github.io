@@ -11,19 +11,19 @@ bannerImage: assets/images/blog/landing-page/main-banner.jpeg
         Welcome to my little corner of the interweb. I use this space to
         document my thoughts, rants, raves and travels. It is currently hidden
         from search engines so, if you've got here, I've probably invited you
-        along you lucky, lucky thing you! In reality, you're probably my mum.
+        along you lucky, lucky thing you! Truth is, you're probably my mum.
       </p>
     </div>
   </section>
 
   <section class="centering-container">
     <div class="max-width-constraint">
-      <h2 class="section-heading">Latest Posts</h2>
+      <h1 class="section-heading">Latest Posts</h1>
       <div id="blog-post-grid" class="card-grid">
         {% for post in site.posts %}
         <div class="card">
           <div class="card__image-container">
-            <img src="{{ post.cardImage }}" alt="" lazy />
+            <img class="card__image" src="{{ post.cardImage }}" alt="" lazy />
           </div>
           <div class="card__text-container">
             <p class="card__title">{{ post.title }}</p>
