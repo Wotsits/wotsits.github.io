@@ -4,6 +4,7 @@ title: A Day in Guangzhou, China
 date: 2nd November 2026
 bannerImage: /assets/images/blog/landing-page/main-banner.jpeg
 cardImage: /assets/images/blog/landing-page/main-banner.jpeg
+tag: travel
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque itaque magnam, eum repellat obcaecati ad commodi voluptas, sunt quis nihil officiis laudantium odio impedit doloribus eveniet earum sint. Cum, in?
