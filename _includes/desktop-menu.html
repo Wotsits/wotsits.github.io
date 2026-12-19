@@ -10,11 +10,9 @@
       onclick="selectDarkMode()"
     ></i>
   </div>
-  <!-- <li><a href="index.html">Home</a></li> -->
-  <!--<li><a href="about.html">About</a></li> -->
-  <li><a href="portfolio.html">Portfolio</a></li>
-  <!-- <li><a href="blog.html">Blog</a></li> -->
-  <li><a href="contact.html">Contact Me</a></li>
+  {% for item in site.data.mainNav %}
+    <li><a href="{{ item.path }}"{% if page.url == item.path %} class="current"{% endif %}>{{ item.label }}</a></li>
+  {% endfor %}
 </nav>
 
 <div id="burger" onclick="openCloseNav()">

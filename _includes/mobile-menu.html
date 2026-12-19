@@ -4,10 +4,22 @@
   </div>
   <nav id="mobile-nav-menu-items">
     <li><a href="index.html">Home</a></li>
-    <!--<li><a href="about.html">About</a></li> -->
-    <li><a href="portfolio.html">Portfolio</a></li>
-    <!--<li><a href="blog.html">Blog</a></li> -->
-    <li><a href="contact.html">Contact Me</a></li>
+    {% for item in site.data.mainNav %}
+    <li>
+      <a
+        href="{{ item.path }}"
+        {%
+        if
+        page.url="item.path"
+        %}
+        class="current"
+        {%
+        endif
+        %}
+        >{{ item.label }}</a
+      >
+    </li>
+    {% endfor %}
     <div id="dark-light-switch-container">
       <i
         class="fa-solid fa-sun dark-light-switch"
