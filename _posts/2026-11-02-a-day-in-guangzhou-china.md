@@ -2,8 +2,8 @@
 layout: post
 title: A Day in Guangzhou, China
 date: 2nd November 2026
-bannerImage: /assets/images/blog/landing-page/main-banner.jpeg
-cardImage: /assets/images/blog/landing-page/main-banner.jpeg
+bannerImage: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-22.jpeg
+cardImage: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-05.jpeg
 tag: travel
 gallery: 
     - url: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/01-01.jpeg
@@ -58,6 +58,3 @@ gallery:
 
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Doloremque itaque magnam, eum repellat obcaecati ad commodi voluptas, sunt quis nihil officiis laudantium odio impedit doloribus eveniet earum sint. Cum, in?
-
-Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veritatis magni fugiat blanditiis at ad dolorum mollitia porro. Molestiae, accusamus sequi expedita cum quam temporibus eius natus doloribus! Excepturi, necessitatibus alias.
