@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="/assets/css/components/footer.css" />
     <link rel="stylesheet" href="/assets/css/components/banner.css" />
     <link rel="stylesheet" href="/assets/css/components/card-grid.css" />
+    <link rel="stylesheet" href="/assets/css/packages/ss-photo-gallery/ss-photo-gallery.css"
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -40,7 +41,31 @@
       <section class="centering-container">
         <div class="post max-width-constraint">
           <h1 class="post__heading">{{ page.title }}</h1>
-          {{ content }}
+          {{ content }} 
+          
+          {% if page.gallery %}
+
+          <section class="centering-container blue-section">
+            <div class="max-width-constraint">
+              <h2 class="section-heading">Gallery</h2>
+              <div
+                class="ss-photo-gallery"
+              >
+                
+                {% for photo in page.gallery %}
+
+                <div class="ss-photo-gallery__img-container">
+                  <img src="{{ photo.url }}" alt="" />  
+                </div>              
+                
+                {% endfor %}
+
+              </div>
+            </div>
+          </section>
+
+          {% endif %}
+
         </div>
       </section>
     </main>
@@ -51,5 +76,8 @@
       src="https://kit.fontawesome.com/ae67d7c6f3.js"
       crossorigin="anonymous"
     ></script>
+    <script
+      src="/assets/js/packages/ss-photo-gallery/ss-photo-gallery.js">
+    </script>
   </body>
 </html>

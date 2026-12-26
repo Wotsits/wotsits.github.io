@@ -1,0 +1,96 @@
+.ss-photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+}
+
+.ss-photo-gallery__img-container {
+    flex-grow: 0;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 1rem;
+    max-width: 100%;
+}
+
+.ss-photo-gallery__img-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Make gallery images clickable */
+.ss-photo-gallery__img-container {
+    cursor: pointer;
+}
+
+/* Lightbox overlay */
+.ss-photo-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 30px;
+    background: rgba(0, 0, 0, 0.92);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* Open state */
+.ss-photo-lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Lightbox image */
+.ss-photo-lightbox img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+/* Close button */
+.ss-photo-lightbox__close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: white;
+
+    font-size: 36px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.ss-photo-lightbox__close:hover {
+    opacity: 0.7;
+}
+
+/* Prevent background scrolling */
+body.ss-lightbox-open {
+    overflow: hidden;
+}
