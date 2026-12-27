@@ -44,6 +44,8 @@
 
 .card__date {
     font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+    line-height: 1rem;
 }
 
 .card__link {
@@ -66,4 +68,9 @@
     border-radius: 5px;
     margin: 0;
     line-height: 10px;
+}
+
+.card__exert {
+    line-height: 1.7rem;
+    font-size: 1rem;
 }
