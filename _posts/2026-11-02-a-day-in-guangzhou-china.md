@@ -58,32 +58,64 @@ gallery:
 
 ---
 
-***In early November 2026, Gina & I headed to the other side of the world to spend four and a half months in New Zealand.  On our way, we laid over in Guangzhou, China.  The layover was 18 hours, so we had some time to tackle the jet lag and explore this funky little chinese city.***
+***In early November 2026, Gina and I headed to the other side of the world to spend four and a half months in New Zealand. On the way, we stopped over in Guangzhou, China. With an 18-hour layover ahead of us, we had plenty of time to tackle the jet lag and explore this funky little Chinese city.***
 
 ## Take Off
 
-Our trip started late afternoon, the day before our flight.  What I'm about to describe may sound like torture, but there was method to the madness.  We did it to minimize the impact of jet lag as much as possible.  
+Our adventure started late afternoon the day before our flight. What I'm about to describe might sound like torture, but there was method to the madness. We were trying to minimise the impact of jet lag as much as possible.
 
-Gina's dad was kind enough to drive us to the train station so, slightly later than planned, we piled into his car and drove the slightly stressful 90mins to Crewe.  Thankfully, we made the train with little time to spare.  Once in London, we walked from Euston to Kings Cross and then got the train for their down to Gatwick.  It was almost 2am by the time we got to Gatwick and we were both exhausted, so I settled down for a nap on the floor before our early morning flight.  Gina couldn't sleep, so spent a long night listen to me snore.  
+Gina's dad was kind enough to drive us to the train station, so, slightly later than planned, we piled into his car and set off on the slightly stressful 90-minute drive to Crewe. Thankfully, we made the train with little time to spare.
 
-> We did this on purpose... We wanted to be tired for the first leg of our trip.  Our flight departed Datwick at 9am and after 11 hours, we would find ourselves in China at 6am local time.  We wanted to sleep on this leg of the flight so we wanted to be exhausted.  
+Once in London, we walked from Euston to King's Cross before catching the train down to Gatwick. It was almost 2am by the time we arrived, and we were both exhausted. I settled down for a nap on the airport floor ahead of our early morning flight. Gina, meanwhile, couldn't sleep and spent a long night listening to me snore.
 
-Early the following morning we boarded the first leg of our flight - 11 hours from Gatwick to Guangzhou, China.  China Southern airlines hadn't instilled the greatest confidence.  Head to their website to find out why.  For a country leading the world technologically, their UX is somewhat lacking...  But their plane was delightful and the flight was perfect.  The food was lovely - Gina had the vegan meal and I had the normal chinese meal and both were super tasty.  
+> This was all part of the plan! We deliberately wanted to be exhausted for the first leg of our journey. Our flight departed Gatwick at 9am and, after 11 hours in the air, we'd find ourselves in China at 6am local time. The idea was to sleep on the plane, get our body clocks moving in the right direction and hopefully minimise the jet lag. 
 
-We both had a little nap during the flight but I managed to watch Project Hail Mary and Housemaid which were both pretty cool movies.  
+Early the following morning, we boarded the first leg of our journey: an 11-hour flight from Gatwick to Guangzhou, China.
 
-## Arriving in China 
+China Southern Airlines hadn't exactly inspired confidence. Take a look at their website and you'll understand why. For a country that's leading the world technologically, their user experience is somewhat lacking! Thankfully, the plane itself was delightful and the flight was pretty much perfect. The food was lovely too. Gina had the vegan meal, while I went for the standard Chinese option, and both were surprisingly tasty.
 
-Arriving in China was wonderfully disorganised. 😬 It took us a while to figure out what we needed to do in order to leave the airport.  I'm still not totally sure we got it right, but the passport control folks seemed happy enough to let us go and we wandered out into the arrivals area of the airport.  
+We managed to squeeze in a little sleep during the flight, although I also found time to watch *Project Hail Mary* and *The Housemaid*, both of which were pretty cool films.
 
-Our first priority was to get a little sleep.  A side note here, China Southern rock!  Firstly, at the time of writing this, they carry bikes for free as part of your hold luggage entitlement.  We didn't bring our bikes on this trip, but for me as someone who likes a bike ride, that's a massive plus!  Secondly, if you connect in Guangzhou on a China Southern flight, you get heaps of cool perks.  Most importantly, you get a free hotel room to get some rest.  You have to book this in advance, but it's totally free and pretty easy to organise.  There is a free transfer from the airport and, despite to distinct 80s communist feel to the hotel building, the whole experience was awesome!  The room was huge and was rocking a distinct *business faux luxury* ambiance.  Think 90s Holiday Inn.
+## Arriving in China
 
-We had to check out of the hotel by midday, so after the shortest 3 hour nap of our lives, we woke up more groggy than we had been before we slept.  As rough as this felt, I think that nap sort of saved us a little as by the time we got back on our second leg flight, I was wrecked.  
+Arriving in China was wonderfully disorganised. 😬 It took us a little while to work out exactly what we needed to do to get out of the airport. I'm still not entirely convinced we got everything right, but the passport control folks seemed happy enough to let us through, and before long we were wandering around the arrivals hall.
 
-We went back to the airport to figure out how to get into the city.  In the arrivals area was a big kiosk with *Free City Tour* emblazoned across signage.  Lingering for more than a moment, we were approached by a very sweet lady who informed us that, whilst the tour wasn't available at this time, we could take the *free self-guided metro tour*.  We asked her what was involved and she excitedly told us that we basically get a free metro pass and a map.  My sister will tell you, I love a freebie, so I signed my life away on some carbon copy form she was wielding and we were off.  
+Our first priority was to find somewhere to get a bit of sleep.
 
-## Guagzhou
+A quick side note here: China Southern absolutely rocks!
 
-Full disclosure, we made a list of things we wanted to see in Guangzhou before we left the UK.  We didn't see any of them! 😂 To be totally honest, we just walked around and took in the places we went to.  We got some lunch in a funky little vegan restaurant.  We visited Guangxiao Temple. We walked through sweet little market style streets which contain little shops that seem to stock only one type of item each - old hifi systems, pots, mushrooms, tea.  We walked through municipal parks and watched chinese people playing card games.  We just sort of mooched about.  And it was AWESOME! Turns out China is SUPER Chinese!!!  That perhaps seems obvious, but if you walk around a european city, you could be in any European city!  But Guangzhou felt really Chinese!  It was very cool!  
+Firstly, at the time of writing, they allow you to take bikes as part of your checked baggage allowance, completely free of charge. We didn't bring our bikes on this trip, but as someone who loves a bike ride, that's a massive bonus!
 
-Eventually, we made our way back to the airport and boarded the second leg our flight to New Zealand.  I promptly fell asleep and basically woke up in Auckland... 
+Secondly, if you're connecting through Guangzhou on a China Southern flight, there are some brilliant little perks. Most importantly, you can get a completely free hotel room to catch up on some sleep. You need to book it in advance, but it's free and surprisingly easy to organise.
+
+There's even a complimentary transfer from the airport. The hotel itself had a distinctly 80s communist feel to it, but the whole experience was fantastic. The room was enormous and had a rather unique *business faux-luxury* vibe. Think 90s Holiday Inn, and you're pretty much there.
+
+We had to check out by midday, so after what felt like the shortest three-hour nap of our lives, we woke up feeling somehow groggier than before we'd gone to sleep. Despite that, I think the nap probably saved us. By the time we boarded our second flight, I was absolutely wrecked.
+
+Back at the airport, we set about figuring out how to get into the city.
+
+In the arrivals hall, we spotted a big kiosk with *Free City Tour* emblazoned across the signage. We'd barely had a chance to stop and look when a very sweet lady approached us. She explained that, although the organised tour wasn't available at that time, we could take part in the *free self-guided metro tour* instead.
+
+Naturally, we asked what that involved. With great enthusiasm, she explained that we'd basically get a free metro pass and a map.
+
+My sister will tell you that I absolutely love a freebie, so I didn't need much convincing. I signed my life away on a carbon-copy form she was waving around, grabbed our passes and off we went!
+
+## Guangzhou
+
+Full disclosure: we'd put together a list of things we wanted to see in Guangzhou before leaving the UK. We didn't see a single one of them! 😂
+
+To be honest, we just wandered around, taking in whatever happened to be in front of us. We found a funky little vegan restaurant for lunch, visited Guangxiao Temple and meandered through some lovely little market-style streets.
+
+These streets were particularly interesting. They were lined with tiny shops, each seemingly specialising in just one type of thing. Old hi-fi systems, pots, mushrooms, tea... you name it, there was probably a shop dedicated to it.
+
+We wandered through municipal parks, watched locals playing card games and generally just mooched about.
+
+And it was AWESOME!
+
+One thing that really struck me was just how Chinese China was. That might sound ridiculously obvious, but think about it: wander around almost any European city and, despite the local quirks, you could probably be in any number of places across the continent. Guangzhou felt completely different. It had a character and atmosphere that felt unmistakably Chinese.
+
+It was fascinating, wonderfully unfamiliar and a really cool place to spend a few hours.
+
+Eventually, we made our way back to the airport, ready to board the second leg of our journey to New Zealand.
+
+I promptly fell asleep and, more or less, woke up in Auckland...
