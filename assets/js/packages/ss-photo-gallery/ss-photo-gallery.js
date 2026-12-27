@@ -94,6 +94,11 @@ function buildGallery() {
 
 function initLightbox() {
 
+    // Get all gallery images
+    const images = [...document.querySelectorAll(".ss-photo-gallery img")];
+
+    let currentIndex = 0;
+
     // Create the lightbox
     const lightbox = document.createElement("div");
 
@@ -104,21 +109,52 @@ function initLightbox() {
                 aria-label="Close lightbox">
             &times;
         </button>
+
+        <button class="ss-photo-lightbox__nav ss-photo-lightbox__prev"
+                aria-label="Previous image">
+            &#10094;
+        </button>
+
         <img src="" alt="">
+
+        <button class="ss-photo-lightbox__nav ss-photo-lightbox__next"
+                aria-label="Next image">
+            &#10095;
+        </button>
     `;
 
     document.body.appendChild(lightbox);
 
     const lightboxImg = lightbox.querySelector("img");
+
     const closeButton = lightbox.querySelector(
         ".ss-photo-lightbox__close"
     );
 
-    // Open lightbox
-    function openLightbox(img) {
+    const prevButton = lightbox.querySelector(
+        ".ss-photo-lightbox__prev"
+    );
+
+    const nextButton = lightbox.querySelector(
+        ".ss-photo-lightbox__next"
+    );
+
+    // Display an image
+    function showImage(index) {
+
+        currentIndex = (index + images.length) % images.length;
+
+        const img = images[currentIndex];
 
         lightboxImg.src = img.currentSrc || img.src;
         lightboxImg.alt = img.alt || "";
+
+    }
+
+    // Open lightbox
+    function openLightbox(index) {
+
+        showImage(index);
 
         lightbox.classList.add("active");
         document.body.classList.add("ss-lightbox-open");
@@ -135,14 +171,28 @@ function initLightbox() {
 
     }
 
+    // Previous image
+    function previousImage() {
+        showImage(currentIndex - 1);
+    }
+
+    // Next image
+    function nextImage() {
+        showImage(currentIndex + 1);
+    }
+
     // Attach click events to gallery images
-    document.querySelectorAll(".ss-photo-gallery img").forEach(img => {
+    images.forEach((img, index) => {
 
         img.addEventListener("click", () => {
-            openLightbox(img);
+            openLightbox(index);
         });
 
     });
+
+    // Navigation buttons
+    prevButton.addEventListener("click", previousImage);
+    nextButton.addEventListener("click", nextImage);
 
     // Close button
     closeButton.addEventListener("click", closeLightbox);
@@ -156,14 +206,21 @@ function initLightbox() {
 
     });
 
-    // Escape key to close
+    // Keyboard navigation
     document.addEventListener("keydown", event => {
 
-        if (event.key === "Escape" &&
-            lightbox.classList.contains("active")) {
+        if (!lightbox.classList.contains("active")) return;
 
+        if (event.key === "Escape") {
             closeLightbox();
+        }
 
+        if (event.key === "ArrowLeft") {
+            previousImage();
+        }
+
+        if (event.key === "ArrowRight") {
+            nextImage();
         }
 
     });
