@@ -28,7 +28,7 @@ bannerImage: assets/images/blog/landing-page/main-banner.jpeg
           <div class="card__text-container">
             <p class="card__title">{{ post.title }}</p>
             <p class="card__date">{{ post.date | date: "%-d %B %Y" }}</p>
-            <p class="card__exert">{{ post.excerpt }}</p>
+            <p class="card__exert">{{ post.excerpt | strip_html | strip_newlines | escape }}</p>
             <div class="card__tag-container">
               {% for tag in post.tags %}
               <p class="card__tag">{{ tag | capitalize }}</p>
