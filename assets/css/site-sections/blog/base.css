@@ -17,6 +17,10 @@
     --border: 1px solid #fff;
 }
 
+html {
+  scroll-padding-top: 2rem;
+  scroll-behavior: smooth;
+}
 
 body {
     background-color: var(--background-color);
@@ -34,16 +38,28 @@ h1 {
 strong, b {
     font-weight: bold;
 }
+em, i {
+    font-style: italic;
+}
 
+blockquote {
+    border-left: 3px solid var(--fourth-color);
+    padding-left: 10px;
+    color: var(--fourth-color);
+    font-weight: normal;
+}
 
 .section-heading {
     font-size: 2rem;
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
+    margin-top: 0;
     border-left-width: 5px;
     border-left-color: var(--first-color);
     border-left-style: solid;
-    padding-left: 10px
+    padding-left: 10px;
+    color: var(--background-color);
 }
+
 p {
     font-size: 1.2rem;
     line-height: 1.7rem;

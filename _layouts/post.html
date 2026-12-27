@@ -41,13 +41,18 @@
       <section class="centering-container">
         <div class="post max-width-constraint">
           <h1 class="post__heading">{{ page.title }}</h1>
+          
+          {% if page.gallery %}
+            <p><a href="#gallery">Skip to Gallery</a></p>
+          {% endif %}
+
           {{ content }} 
           
           {% if page.gallery %}
 
           <section class="centering-container blue-section">
             <div class="max-width-constraint">
-              <h2 class="section-heading">Gallery</h2>
+              <h2 id="gallery" class="section-heading">Gallery</h2>
               <div
                 class="ss-photo-gallery"
               >
