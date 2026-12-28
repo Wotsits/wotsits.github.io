@@ -4,7 +4,7 @@ title: A Day in Guangzhou, China
 date: 2nd November 2026
 bannerImage: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-22.jpeg
 cardImage: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-05.jpeg
-tag: travel
+tags: [travel, new zealand 2026]
 gallery: 
     - url: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/01-01.jpeg
     - url: /assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/01-02.jpeg

@@ -4,7 +4,7 @@ title: Kaikora and Gore Bay
 date: 10th December 2026
 bannerImage: /assets/images/blog/posts/2026/12/10-kaikora-and-gore-bay/14.jpeg
 cardImage: /assets/images/blog/posts/2026/12/10-kaikora-and-gore-bay/14.jpeg
-tag: travel
+tags: [travel, new zealand 2026]
 gallery: 
     - url: /assets/images/blog/posts/2026/12/10-kaikora-and-gore-bay/01.jpeg
     - url: /assets/images/blog/posts/2026/12/10-kaikora-and-gore-bay/02.jpeg

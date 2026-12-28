@@ -4,7 +4,7 @@ title: Walking the Abel Tasman Coastal Track
 date: 3rd December 2026
 bannerImage: /assets/images/blog/posts/2026/12/03-walking-the-abel-tasman-coastal-track/23.jpeg
 cardImage: /assets/images/blog/posts/2026/12/03-walking-the-abel-tasman-coastal-track/18.jpeg
-tag: travel
+tags: [travel, new zealand 2026]
 gallery: 
     - url: /assets/images/blog/posts/2026/12/03-walking-the-abel-tasman-coastal-track/01.jpeg
     - url: /assets/images/blog/posts/2026/12/03-walking-the-abel-tasman-coastal-track/02.jpeg

@@ -4,7 +4,7 @@ title: Walking the Queen Charlotte Track
 date: 24th November 2026
 bannerImage: /assets/images/blog/posts/2026/11/24-walking-the-queen-charlotte-track/29.jpeg
 cardImage: /assets/images/blog/posts/2026/11/24-walking-the-queen-charlotte-track/29.jpeg
-tag: travel
+tags: [travel, new zealand 2026]
 gallery: 
     - url: /assets/images/blog/posts/2026/11/24-walking-the-queen-charlotte-track/01.jpeg
     - url: /assets/images/blog/posts/2026/11/24-walking-the-queen-charlotte-track/02.jpeg
