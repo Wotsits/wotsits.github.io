@@ -113,31 +113,31 @@ Naturally, we asked what that involved. With great enthusiasm, she explained tha
 
 My sister will tell you that I absolutely love a freebie, so I didn't need much convincing. I signed my life away on a carbon-copy form she was waving around, grabbed our passes and off we went!
 
-[](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-05.jpeg)
+![](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-05.jpeg)
 
 ## Guangzhou
 
 Full disclosure: we'd put together a list of things we wanted to see in Guangzhou before leaving the UK. We didn't see a single one of them! 😂
 
-[](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-10.jpeg)
+![](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-10.jpeg)
 
 To be honest, we just wandered around, taking in whatever happened to be in front of us. We found a funky little vegan restaurant for lunch, visited Guangxiao Temple and meandered through some lovely little market-style streets.
 
-[](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-02.jpeg)
+![](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-02.jpeg)
 
 These streets were particularly interesting. They were lined with tiny shops, each seemingly specialising in just one type of thing. Old hi-fi systems, pots, mushrooms, tea... you name it, there was probably a shop dedicated to it.
 
-[](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-14.jpeg)
+![](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-14.jpeg)
 
 We wandered through municipal parks, watched locals playing card games and generally just mooched about.
 
-[](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-16.jpeg)
+![](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-16.jpeg)
 
 And it was AWESOME!
 
 One thing that really struck me was just how Chinese China was. That might sound ridiculously obvious, but think about it: wander around almost any European city and, despite the local quirks, you could probably be in any number of places across the continent. Guangzhou felt completely different. It had a character and atmosphere that felt unmistakably Chinese.
 
-[](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-27.jpeg)
+![](/assets/images/blog/posts/2026/11/02-a-day-in-guangzhou-china/04-27.jpeg)
 
 It was fascinating, wonderfully unfamiliar and a really cool place to spend a few hours.
 
