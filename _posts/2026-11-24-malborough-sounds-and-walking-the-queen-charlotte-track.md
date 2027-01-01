@@ -55,32 +55,64 @@ gallery:
     - url: /assets/images/blog/posts/2026/11/24-marlborough-sounds-and-walking-the-queen-charlotte-track/41.jpeg
 ---
 
-***After crossing the Cooke Strait, we spent a few days up near Picton.  We had a few bits of life admin to sort out.  There's a couple of campsites that sit on the south shore of the Queen Charlotte Sound - A little DOC site called Aussie Bay and a super posh site called Mamorangi.  The coastline here promised stringrays and pretty big starfish.***
+***After crossing the Cook Strait, we spent a few days around Picton, taking care of a few bits of life admin before heading off on our first multi-day hike. There are a couple of campsites tucked away on the southern shores of Queen Charlotte Sound: a little DOC site called Aussie Bay and the rather more upmarket Mistletoe Bay. The coastline here promised stingrays and some pretty enormous starfish, so we were keen to explore.***
 
-We spent some time getting prepared for our first multi-day hike - the Queen Charlotte Track.  This 72km track runs from Ship Cove to Anakiwa.  We took 5 days to walk the track and it was honestly the best thing we've done so far.  
+We spent a bit of time getting ourselves organised for the Queen Charlotte Track, a 72km trail running from Ship Cove to Anakiwa. We took five days to walk it and, honestly, it's been the best thing we've done so far.
 
-Ship Cove was James Cook's favourite anchorage on many visits to the area in the 1770s.  It was New Zealand's first historic reserve and is accessible only by boat.  There's heaps of history here, and around the headland in Cannibal Cove 😬.
+Ship Cove was James Cook's favourite anchorage during his many visits to the area in the 1770s. It was also New Zealand's first historic reserve and is accessible only by boat. There's a huge amount of history here, including some rather darker history around the headland at Cannibal Cove 😬.
 
 > On 15 January 1770, Cook anchored HMS Endeavour in the cove, and used it as a base to replenish supplies of food, water and wood after his long Pacific voyage. While his ship was overhauled at anchor, Cook made a headquarters on the shore, ordering the planting of vegetable gardens and construction of an enclosure for pigs. Cook would return to the cove a further five times over the course of his first, second and third voyages to the Pacific Ocean. In other parts of New Zealand the contact was brief, but here it was sustained.
 
 ## Day One
 
-The track traditionally runs from north to south (east to west) and Ship Cove is accessible only by boat so we arranged a transfer out to the start from Picton.  The trip out was awesome.  Firstly, it felt like it took ages.  The journey out puts 72km into a pretty sobering perspective.  The skipper was a local boy who's family had been in the area for generations so he spent the journey out telling us all about the Marlborough Sounds.  We stopped on route at Motuara Island, a preditor-free bird reserve which was alive with birdlife.  
+The track traditionally runs from north to south (east to west), and as Ship Cove is only accessible by boat, we arranged a transfer from Picton to the start. The boat trip itself was brilliant. Firstly, it felt like it took forever. Seeing just how long it took to reach the start really put the 72km ahead of us into perspective.
 
-When we got to Ship Cove we were surrounded by day trippers so looked quite a sight with our 15kg backpacks.  The first leg was a short few hours, and took us up out of the cove, over a saddle and down into Schoolhouse Cove.  We pitched our tent with an Aussie girl walking the Te Araroa track and a young german teacher.  We spent the evening chatting with them.  The following morning we dropped into Resolution Bay, a small family run accomodation provider who also stocked coffee.  This led us into a false sense of security.  The rest of the trip was no where near this accessible.  
+Our skipper was a local lad whose family had been in the area for generations, so we spent much of the journey listening to his stories about the Marlborough Sounds. We also stopped at Motuara Island, a predator-free bird reserve that was absolutely alive with birdlife.
 
-## Day Two 
+When we arrived at Ship Cove, we were surrounded by day-trippers, all of whom must have thought we looked quite the sight with our enormous 15kg backpacks. The first leg was a relatively short few hours, taking us up out of the cove, over a saddle and down into Schoolhouse Cove.
 
-Day 2 we walked from Schoolhouse Bay to Camp Bay.  This was 21km but relatively flat and forgiving.  But 21kms is LOOOOOONNNNNNNGGGGGGGG!  At Camp Bay we met a school group, an Australian lady who professed to be a newbie to this sort of thing (but later chats suggested she had done somewhat more than she let on), and an American mountain biking group who were pretty obnoxious.  The school group were very sweet.  We fell asleep to the sound of them cannon balling off of the jetty that night.
+We pitched our tent alongside an Aussie girl walking the Te Araroa Trail and a young German teacher. We spent the evening chatting with them before turning in for the night.
 
-## Day 3
+The following morning, we dropped into Resolution Bay, where a small family-run accommodation business also happened to stock coffee. This gave us a rather false sense of security. It was the last time things felt quite so accessible!
 
-The following morning we set off on at 23km 1000m elevation epic.  This section of the track is BEAUTIFUL!!! The photos we took really don't even come close.  It runs the ridge line that offers views to the north and south.  We leapfrogged the school group and they were honestly the nicest kids we've ever met.  Their teachers had to be called in due to a medical issue with one of the kids at the end and we made sure to tell them how impressed we'd been.  We were totally wrecked by the end of the day.  This section of the track, we had opted to use the boat transfer service for our rucksacks.  When we got to Torea Saddle we realised that to collect our sacks we had to drop down to the jetty then climb back up to the saddle to drop down the other side to the campground.  Honestly, that experience was as close as I've ever got to feeling like a can't keep walking.  It was torture.  And that night felt still feels a little hazy.  I have to say, I was really to give up at that point, but Gina managed to talk me round. 
+## Day Two
 
-## Day 4 
+Day two took us from Schoolhouse Cove to Camp Bay. At 21km, it was a relatively flat and forgiving section of the track. But 21 kilometres is LOOOOOONNNNNNNGGGGGGGG!
 
-The next day, we did a *short* 8km hop from Torea Saddle to Te Mahia Saddle and stayed at the Mistletoe Bay Eco Village.  On route, rumours of ice cream and coffee were circulating amongst the walkers.  A few school groups passed us and excitedly reported that the rumours were true.  There's something magical about the look on a 14 year old's face who is carrying 15kgs almost 30kms but recounting this morning's breakfast ice cream.  Albeit we had only covered 8km on Day 3, we were broken by the time we got to Mistletoe Bay.  The shop with cold Sprite and Magnum ice cream almost moved a 42 year old to tears.  We pitched and went down to the jetty where we watched sting rays float through the crystal clear waters.  
+At Camp Bay, we crossed paths with a school group, an Australian lady who described herself as a complete novice at this sort of thing (although subsequent conversations suggested she'd done rather more than she initially let on), and an American mountain biking group who were, frankly, pretty obnoxious.
 
-## Day 5 
+The school group, on the other hand, were absolutely lovely. We fell asleep that night to the sound of them enthusiastically cannonballing off the jetty. Not a bad way to end the day.
 
-Our walk out the following day was a triump.  Anakiwa was a very welcome sight but it signalled the end of what now feels like a pretty formative experience.  There was something really beautiful about the commeradery and hospitality that we experienced on that walk and it remains the prettiest place we've seen so far.  The Queen Charlotte Track is not one of the Great Walks and as such it is a little more challenging and a little rougher around the edges.  That makes the whole experience more communal.  You genuinely have to look out for the people you are walking with.  
+## Day Three
+
+The following morning, we set off on a 23km, 1,000m elevation-gain epic. This section of the track is BEAUTIFUL! The photos we took don't even begin to do it justice. The trail follows the ridgeline, offering spectacular views out across the Sounds to both the north and south.
+
+We leapfrogged the school group throughout the day and, honestly, they were some of the nicest kids we've ever met. Towards the end of the day, their teachers had to deal with a medical issue involving one of the pupils. We made a point of telling them just how impressed we'd been with the group.
+
+By the time we reached Torea Saddle, we were absolutely wrecked. For this section, we'd opted to use the boat transfer service to carry our rucksacks. What we hadn't appreciated was that collecting them would involve dropping down to the jetty, picking them up, climbing all the way back to the saddle and then descending the other side to reach the campground.
+
+Honestly, that was about as close as I've ever come to feeling like I physically couldn't take another step. It was torture. The rest of that evening is still a little hazy.
+
+I have to admit, I was genuinely ready to throw in the towel at that point. Thankfully, Gina managed to talk me round.
+
+## Day Four
+
+The next day was supposed to be a *short* 8km hop from Torea Saddle to Te Mahia Saddle, where we'd be staying at Mistletoe Bay Eco Village.
+
+Along the way, rumours of ice cream and coffee began circulating amongst the walkers. A few school groups passed us and excitedly confirmed that the rumours were true. There's something quite magical about the look on a 14-year-old's face when they're carrying 15kg for almost 30km but are still absolutely buzzing about having had ice cream for breakfast.
+
+Despite only having 8km to cover that day, we were completely broken by the time we arrived at Mistletoe Bay. The little shop, with its cold Sprite and Magnum ice creams, almost brought this 42-year-old to tears.
+
+We pitched the tent and headed down to the jetty, where we spent some time watching stingrays gliding through the crystal-clear water. It was a pretty special way to spend the afternoon.
+
+## Day Five
+
+Our walk out the following day was a triumph. Anakiwa was a very welcome sight, although reaching it also marked the end of what now feels like a pretty formative experience.
+
+There was something genuinely special about the camaraderie and hospitality we experienced along the way. Five days of sharing campsites, stories, encouragement and the occasional bit of suffering with complete strangers created a real sense of community. It remains the prettiest place we've seen so far.
+
+The Queen Charlotte Track isn't one of New Zealand's Great Walks, and perhaps that's part of its charm. It's a little more challenging and a little rougher around the edges. The facilities aren't quite as polished, and the experience feels a little less curated.
+
+But that also makes it more communal. You're sharing the trail with people of all ages and abilities, and there's a genuine sense that you look out for one another. Whether it's sharing a bit of trail gossip, offering encouragement on a particularly brutal climb or simply enjoying a cold drink together at the end of a long day, there's something really lovely about it.
+
+Five days, 72 kilometres, some spectacular scenery and a fair bit of suffering. We wouldn't have changed a thing. 
